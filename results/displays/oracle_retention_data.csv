@@ -1,0 +1,19 @@
+domain,model,stage,retained_calls,original_calls,retained_percent
+ult,qwen2.5-coder:1.5b,Schema,545,600,90.83333333333333
+ult,qwen2.5-coder:1.5b,Syntax,523,600,87.16666666666667
+ult,qwen2.5-coder:1.5b,Correct,11,600,1.8333333333333333
+ult,qwen2.5-coder:1.5b,Artifact + fault,11,600,1.8333333333333333
+ult,qwen2.5-coder:7b,Schema,600,600,100.0
+ult,qwen2.5-coder:7b,Syntax,588,600,98.0
+ult,qwen2.5-coder:7b,Correct,17,600,2.833333333333333
+ult,qwen2.5-coder:7b,Artifact + fault,17,600,2.833333333333333
+ult,qwen2.5-coder:14b,Schema,600,600,100.0
+ult,qwen2.5-coder:14b,Syntax,588,600,98.0
+ult,qwen2.5-coder:14b,Correct,34,600,5.666666666666666
+ult,qwen2.5-coder:14b,Artifact + fault,34,600,5.666666666666666
+similo,qwen2.5-coder:1.5b,Schema / index,2381,2412,98.71475953565506
+similo,qwen2.5-coder:1.5b,Exact match,766,2412,31.75787728026534
+similo,qwen2.5-coder:7b,Schema / index,2412,2412,100.0
+similo,qwen2.5-coder:7b,Exact match,1713,2412,71.01990049751244
+similo,qwen2.5-coder:14b,Schema / index,2412,2412,100.0
+similo,qwen2.5-coder:14b,Exact match,2164,2412,89.71807628524047

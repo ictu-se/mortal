@@ -58,7 +58,9 @@ and repeat stability, with no inferred nine-condition gate.
 `results/displays/`. Their source measurements are the CSV analysis outputs
 under `results/quality_gates/`. The table fragments are generated locally;
 manuscript sources, manuscript PDFs, and correspondence are not repository
-contents. Three editable table fragments combine related outcomes and omit constant columns. Two empirical figures are exported as PDF and EPS with embedded fonts, a consistent blue palette, and marker or line patterns that also distinguish series.
+contents. Three editable table fragments combine related outcomes and omit constant columns. Three empirical figures are exported as PDF and EPS with embedded fonts, a consistent blue palette, and marker or line patterns that also distinguish series.
+
+For Figure 1, `build_oracle_retention.py` cross-checks 18 stage counts against six historical summaries. It writes `oracle_retention_data.csv`, `oracle_retention.pdf`, and `oracle_retention.eps` to `results/displays/`.
 
 `make historical` reproduces only the 27,108-call historical analysis.
 

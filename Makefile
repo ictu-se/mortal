@@ -12,5 +12,6 @@ historical:
 	$(PYTHON) analyze_quality_gates.py --historical-only
 displays:
 	$(PYTHON) build_empirical_displays.py
+	$(PYTHON) build_oracle_retention.py
 acquire:
 	$(PYTHON) run_family_extension.py --datasets "$(DATASETS)" --variants original --workers 1
